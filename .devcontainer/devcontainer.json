@@ -1,0 +1,10 @@
+{
+	"name": "Python 3",
+	"image": "mcr.microsoft.com/devcontainers/python:2-3.13-trixie",
+	"features": {
+		"ghcr.io/devcontainers/features/node:1": {
+			"version": "lts"
+		}
+	},
+	"forwardPorts": [37863]
+}
